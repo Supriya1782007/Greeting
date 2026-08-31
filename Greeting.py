@@ -1,2 +1,2 @@
 name=input("Enter the name")
-print ("Hello,",name,"welcome")
+print ("Hello,",name,"wel come")
